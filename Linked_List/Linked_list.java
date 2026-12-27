@@ -1,13 +1,13 @@
 package Linked_List;
 
-class Node{
-    int val;       //some uses daata, some uses val.
-    Node next;
+// class Node{
+//     int val;
+//     Node next;
 
-    Node(int val){
-        this.val=val;
-    }
-}
+//     Node(int val){
+//         this.val=val;
+//     }
+// }
 
 public class Linked_list {
     public static void main(String[] args){
